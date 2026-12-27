@@ -64,7 +64,7 @@ SplitWiseX/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/SplitWiseX.git
+git clone https://github.com/sahiiil2099/SplitWiseX.git
 cd SplitWiseX
 ```
 
@@ -124,7 +124,7 @@ npm test
 
 ## Author
 
-Your Name
+Sahil Panchal
 
 ## License
 
