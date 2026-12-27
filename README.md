@@ -4,6 +4,12 @@ A full-stack personal finance and expense-sharing platform built using the PERN 
 
 SplitWiseX helps users manage their personal finances, track income and expenses, share expenses with friends, and simplify group settlements.
 
+## Live Demo
+
+**Live Application:** https://split-wise-x-puce.vercel.app
+
+**Backend API:** https://splitwisex-0ioi.onrender.com
+
 ## Features
 
 - User registration and authentication
@@ -116,11 +122,11 @@ npm test
 
 ## Future Improvements
 
-- Budget management
-- CSV transaction exports
-- Recurring transactions
-- Enhanced financial reports
-- Deployment and production optimization
+- Add recurring transactions.
+- Add email notifications and reminders.
+- Add export functionality for financial reports.
+- Improve mobile responsiveness.
+- Add automated end-to-end testing.
 
 ## Author
 
