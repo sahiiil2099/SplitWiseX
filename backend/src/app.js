@@ -30,9 +30,11 @@ app.use((err, req, res, next) => {
   if (statusCode >= 500) console.error(err);
 
   res.status(statusCode).json({
-    error: err.message || 'Internal server error',
-    ...(err.details && { details: err.details }),
-  });
+  error: statusCode >= 500
+    ? 'Internal server error'
+    : err.message || 'Request failed',
+  ...(statusCode < 500 && err.details && { details: err.details }),
+});
 });
 
 module.exports = app;
